@@ -1,0 +1,21 @@
+.card{
+    background-color: rgb(136, 79, 139);
+    border-radius: 20px;
+    padding: 100px;
+    border-style:solid;
+    border-color: black;
+    text-align: center;
+
+}
+li{
+    text-align: center;
+    padding-right: 25px;
+    list-style: none;
+}
+.btn{
+    background-color: rgb(112, 82, 137);
+    border-color: black;
+}
+body{
+    background-color: rgb(209, 167, 216);
+}
